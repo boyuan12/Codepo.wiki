@@ -18,16 +18,23 @@ Then, once you click on the link, you should see the login page, go ahead and fi
 ![](https://res.cloudinary.com/boyuan12/image/upload/v1600326627/Screen_Shot_2020-09-17_at_12.10.21_AM_kbmfmq.png) 
 `/auth/login/`
 
-And you should be redirect to the homepage.
+And you should be redirected to the homepage.
 
 ## Forgot Password
-As human, we always forgot password. If you forgot password, you can visit `/auth/forgot-password/` to reset your password. 
+As humans, we always forgot passwords. If you forgot password, you can visit `/auth/forgot-password/` to reset your password. 
 ![](https://res.cloudinary.com/boyuan12/image/upload/v1604792052/Screen_Shot_2020-11-07_at_3.34.08_PM_flatwi.png)
 `/auth/forgot-password/`
 
-It will display "Success, please check your email". Then, if you take a look of an email, you will see a link to change your password.
+It will display "Success, please check your email". Then, if you take a look at the email, you will see a link to change your password.
 ![](https://res.cloudinary.com/boyuan12/image/upload/v1604793206/Screen_Shot_2020-11-07_at_3.53.19_PM_aiexjr.png)
 
-Once you clicked on the password reset link, you can type new password. Like this:
+Once you clicked on the password reset link, you can type a new password. Like this:
 ![](https://res.cloudinary.com/boyuan12/image/upload/v1604793269/Screen_Shot_2020-11-07_at_3.54.26_PM_ytitnq.png)
 `/auth/forgot-password/<TOKEN>`
+
+
+***
+
+Current version: **alpha-0.0.1**
+
+Latest update: **Nov 7th, 2020**
