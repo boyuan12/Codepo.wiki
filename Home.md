@@ -8,4 +8,5 @@ This wiki going to read updates as new features are released.
 
 ***
 
-Current version **alpha-0.0.1**
+Current version: **alpha-0.0.1**
+Latest update: **Nov 5th, 2020**
